@@ -57,9 +57,9 @@
 <div class="container">
     <h1>Welcome to My Travel Blog</h1>
 
-    <h2>Your Name</h2>
-    <p><strong>Course:</strong> IPT 301</p>
-    <p><strong>Section:</strong> Your Section</p>
+    <h2>Keitch Alilin</h2>
+    <p><strong>Course:</strong>BSIT</p>
+    <p><strong>Section:</strong> SECTION-2</p>
 
     <p>
         Welcome to my travel blog! This website shares interesting
